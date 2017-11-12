@@ -8,7 +8,7 @@
 
 depuis cmder (ouvert avec droit admin) :
 1. yarn :  npm install --global yarn
-2. npm install -g @angular/cli
+2. npm install -g @angular/cli ou npm install --save-dev @angular/cli@latest
 3. yarn add bootstrap@4.0.0-beta 
 4. yarn add jquery
 
